@@ -1,0 +1,37 @@
+{
+  "request": {
+    "student_id": "S002",
+    "name": "Bilal Ahmed",
+    "grades": {
+      "class_8": {
+        "Math": 55,
+        "Science": 60,
+        "English": 78,
+        "Social_Studies": 82,
+        "Economics": 85
+      },
+      "class_9": {
+        "Math": 58,
+        "Accountancy": 88,
+        "Business_Studies": 84,
+        "English": 80,
+        "Economics": 90
+      },
+      "class_10": {
+        "Math": 60,
+        "Accountancy": 91,
+        "Business_Studies": 87,
+        "English": 82,
+        "Economics": 93
+      }
+    }
+  },
+  "response": {
+    "recommended_stream": "Commerce",
+    "interest_meter": 79,
+    "justification": "- Exceptional performance in core vocational subjects with high averages in Accountancy (89.5), Economics (89.3), and Business Studies (85.5), indicating a strong foundational aptitude for the Commerce curriculum.\n- Significant disparity in academic clusters where the Commerce score (80.8) drastically outperforms Science-related clusters (PCM: 58.9, Biology: 60.0), making Commerce the most viable path for academic success.\n- Consistent mastery of Social Studies (82.0) and English (80.0) suggests strong analytical and communication skills necessary for theoretical and practical business applications.\n- Strategic career alignment based on a high Interest Meter (79/100) and poor performance in Mathematics (57.7) and Science (60.0), which would pose significant hurdles in STEM-based streams.",
+    "review_verdict": "SUPPORTED",
+    "review_notes": "- High performance in core Commerce subjects, with Accountancy averaging 89.5 and Economics averaging 89.3, significantly outperforming all other disciplines.\n- Clear aptitude disparity between streams, as the Commerce cluster score (80.8) is substantially higher than the Science/PCM cluster score (58.9).\n- Consistent upward trend in specialized subjects from Class 9 to Class 10, notably Accountancy (88 to 91) and Economics (90 to 93).\n- Sustained low performance in Math (57.7 average) and Science (60.0) renders the student unsuitable for technical or scientific streams."
+  },
+  "timestamp": "2026-02-20T00:09:04.232933Z"
+}

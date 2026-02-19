@@ -1,0 +1,37 @@
+{
+  "request": {
+    "student_id": "S001",
+    "name": "Ayesha Khan",
+    "grades": {
+      "class_8": {
+        "Math": 88,
+        "Science": 72,
+        "English": 65,
+        "Social_Studies": 60,
+        "Biology": 45
+      },
+      "class_9": {
+        "Math": 91,
+        "Physics": 85,
+        "Chemistry": 80,
+        "English": 68,
+        "Biology": 50
+      },
+      "class_10": {
+        "Math": 93,
+        "Physics": 89,
+        "Chemistry": 82,
+        "English": 70,
+        "Biology": 55
+      }
+    }
+  },
+  "response": {
+    "recommended_stream": "Science (PCM)",
+    "interest_meter": 77,
+    "justification": "- Exceptional quantitative aptitude with a consistent average of 90.7 in Mathematics, the highest-scoring subject across all academic years.\n- Strong technical proficiency in physical sciences, evidenced by high scores in Physics (87.0) and Chemistry (81.0) compared to the general Science average (72.0).\n- Superior Science (PCM) cluster score of 82.7, which significantly outperforms the Biology cluster score (67.7) by 15 percentage points.\n- Distinct preference for analytical subjects over descriptive ones, as shown by the performance gap between core PCM subjects and Biology (50.0) or Social Studies (60.0).",
+    "review_verdict": "SUPPORTED",
+    "review_notes": "- The student demonstrates exceptional aptitude in Mathematics, maintaining a 90.7 average with a consistent upward trajectory from Class 8 (88) to Class 10 (93).\n- Technical core subjects show high proficiency, with Physics and Chemistry averages at 87.0 and 81.0 respectively, resulting in a strong PCM cluster score of 82.7.\n- Performance in Biology is significantly lower (50.0 average), justifying the recommendation of the PCM stream over PCB.\n- English (67.7) and Social Studies (60.0) averages are notably lower than science-based subjects, confirming a quantitative academic lean."
+  },
+  "timestamp": "2026-02-20T00:06:09.586592Z"
+}
